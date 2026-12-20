@@ -50,8 +50,8 @@
   {
     "id": "689d4fb2-0001-0001-689d-689c4fb20001",
     "type": "triple_drop_chance",
-    "start_time": 1797638400,
-    "end_time": 1797724800,
+    "start_time": 1798243200,
+    "end_time": 1798329600,
     "recurring": true,
     "recurrence_type": "weekly"
   }
