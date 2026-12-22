@@ -42,8 +42,8 @@
   {
     "id": "689d4f47-0000-0001-689d-689d4f470000",
     "type": "double_xp",
-    "start_time": 1797890400,
-    "end_time": 1797897600,
+    "start_time": 1798495200,
+    "end_time": 1798502400,
     "recurring": true,
     "recurrence_type": "weekly"
   },
